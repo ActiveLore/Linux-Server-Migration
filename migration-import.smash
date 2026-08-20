@@ -257,6 +257,7 @@ sudo groupadd -g 5000 vmail
 sudo useradd -u 5000 -g vmail -d var/vmail -m vmail
 sudo chown -R vmail:vmail var/vmail
 sudo chmod -R 750 var/vmail
+sudo mkdir -p etc/dovecot/users
 sudo chown root:dovecot etc/dovecot/users
 sudo chmod 640 etc/dovecot/users
 sudo usermod -aG dovecot dovecot
